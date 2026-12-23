@@ -2,25 +2,23 @@ import Button from "./Button"
 import { LeftArrow, RightArrow } from "../assets/images"
 import AppleBasket from "./AppleBasket"
 import "./AppleCounter.css"
-import {createRoot} from 'react-dom/client'
 
-const root = createRoot(document.getElementById('root'))
 const totalAppleCount = 10
 let rightAppleCount = 0
 let leftAppleCount = totalAppleCount - rightAppleCount
-const AppleCounter = () => {
+const AppleCounter = ({root}) => {
   const leftClickHandler = () =>{
     if(rightAppleCount > 0){
       rightAppleCount--
       leftAppleCount++
-      root.render(<AppleCounter />)
+      root.render(<AppleCounter root={root}/>)
     }
   }
   const rightClickHandler = () =>{
     if(leftAppleCount > 0){
       rightAppleCount++
       leftAppleCount--
-      root.render(<AppleCounter />)
+      root.render(<AppleCounter root={root}/>)
     }
   }
 
