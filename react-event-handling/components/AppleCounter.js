@@ -22,7 +22,7 @@ const AppleCounter = () => {
       leftAppleCount--
       root.render(<AppleCounter />)
     }
-  }
+  
 
   return (
     <section>
