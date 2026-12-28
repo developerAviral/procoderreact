@@ -1,7 +1,9 @@
 const Button = ({imageUrl, clickHandler, children}) => {
     console.log(children)
     return(
-        <button onClick={clickHandler} title={children}>
+        <button 
+        className="button"
+        onClick={clickHandler} title={children}>
             {children}   {/* child props */}
             <img src={imageUrl} alt={children} />
         </button>
