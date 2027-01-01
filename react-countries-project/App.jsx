@@ -1,10 +1,21 @@
 import Header from "./components/Header"
 import './App.css'
+import SearchBar from "./components/SearchBar"
+import SelectMenu from "./components/SelectMenu"
+import CountriesList from "./components/CountriesList"
+
 const App = () => {
     return (
         <>
          <Header />
+         <main>
+            <div className="search-filter-container">
+                <SearchBar />
+                <SelectMenu />
+            </div>
+         </main>
+         <CountriesList />
         </>
     )
 }
-export default App
+export default App 
