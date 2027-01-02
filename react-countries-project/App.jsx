@@ -16,8 +16,8 @@ const App = () => {
                 <SelectMenu />
             </div>
          </main>
-         <CountriesList query={query}/>
-        </>
+         { query ==='unmount' ? '' : <CountriesList query={query}/>
+ }       </>
     )
 }
 export default App 
